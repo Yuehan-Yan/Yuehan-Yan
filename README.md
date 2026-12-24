@@ -1,16 +1,15 @@
-## Hi there 👋
+### I'm Yuehan Yan.
 
-<!--
-**Yuehan-Yan/Yuehan-Yan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduated from Newcastle University, UK, with a PhD in Mechanical Engineering.
 
-Here are some ideas to get you started:
+**Mobile robot platform development / Robot customization / AI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Full introduction →](https://yuehan-yan.github.io/)**
+
+---
+
+**Robotics**  
+Self-balancing two-wheeled robots · Robot swarms · Quadruped platform customization · Hardware · Software & control · Perception · Edge AI
+
+**AI**  
+Local model deployment · Agent tools · Multi-agent automation · Application development
